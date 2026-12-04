@@ -53,7 +53,7 @@ Tecnologías
 Cómo usarlo
 
 1. Clona el repositorio:
-   git clone https://github.com/tu-usuario/tu-repositorio.git
+   git clone https://github.com/Kendrc31/CRUDBASTOS
 
 2. Abre el proyecto en tu entorno local (por ejemplo, con Live Server en VS Code
    o el servidor local que utilice tu backend) y accede a MenuPrincipal.html o a
